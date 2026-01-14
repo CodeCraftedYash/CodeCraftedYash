@@ -1,6 +1,6 @@
 # Hi there, I'm Yash Mishra 👋
 
-I’m specialize in frontend and full-stack development using React, TypeScript, and modern JavaScript.
+I specialize in frontend and full-stack development using React, TypeScript, and modern JavaScript.
 I focus on building scalable, performance-oriented applications and understanding how real-world systems behave
 
 ---
