@@ -24,5 +24,5 @@ I focus on building scalable, performance-oriented applications and understandin
 
 ### 📫 How to Reach Me
 
-* **LinkedIn:** [[https://www.linkedin.com/in/ehtishamul-hassan-696972276/?originalSubdomain=in]([https://www.linkedin.com/in/yash-mishra1000/)](https://www.linkedin.com/in/ehtishamul-hassan-696972276/?originalSubdomain=in](https://www.linkedin.com/in/yash-mishra1000/))
+* **LinkedIn:** [https://www.linkedin.com/in/yash-mishra1000/]
 * **Email:** [yashkumarmishra1000@gmail.com](mailto:yashkumarmishra1000@gmail.com) ---
