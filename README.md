@@ -10,7 +10,7 @@ I focus on building scalable, performance-oriented applications and understandin
 **💻 Development**
 * **Backend:** Node.js, Express.js, REST APIs
 * **Frontend:** React, JavaScript, HTML5, CSS3
-* **Databases:** SQL, MySQL, MongoDB, Mongoose
+* **Databases:** SQL, Postgre SQL, Prisma, MongoDB, Mongoose
 * **Tools:** Git, GitHub, Vite, npm, Postman, Chrome DevTools
 * **State & Routing:** Zustand, TanStack Router
 * **Animation:** GSAP, Motion
